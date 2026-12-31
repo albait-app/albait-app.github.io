@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://albait-app.github.io/sitemap.xml
